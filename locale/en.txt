@@ -1,0 +1,35 @@
+#: locale=en
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Untitled 11
+
+## Skin
+
+### Tooltip
+IconButton_138AC8EB_1C81_A718_41B9_C0E861AF42F4.toolTip = Fullscreen
+IconButton_138AC8EB_1C81_A718_41B9_C0E861AF42F4_mobile.toolTip = Fullscreen
+
+## Media
+
+### Title
+panorama_1151FD7D_1BB8_7947_4178_D739CB2C4FC3.label = Living Room
+panorama_12580360_1BB8_697D_41B5_3F78313D7B6C.label = Bedroom 3
+panorama_12583503_1BB8_2EC3_41A9_9A4696EA9831.label = Bedroom 4
+panorama_12583F35_1BB8_DAC7_41A7_4C6CF4326F88.label = Bathroom 2
+panorama_1258599D_1BB8_39C7_41B5_ECF416CAD0D6.label = Bedroom 1
+panorama_12589AE3_1BBF_DB43_41AB_38A5752E103A.label = Bedroom 2
+panorama_1258C233_1BB8_6AC3_41A0_AF203A45BFA2.label = Bathroom 3
+panorama_1258D5EB_1BB8_2943_41B0_71C233E62223.label = Corridor 5
+panorama_12590BC9_1BB8_394F_41B7_3ED4B60366E5.label = Corridor 4
+panorama_12592D98_1BB8_D9CD_41B6_82E98AECA05D.label = Corridor 3
+panorama_1259EFFC_1BB8_3945_419D_7B5EE8662E40.label = Corridor 1
+panorama_1259FED7_1BB8_5B43_419E_742695FED8D6.label = Corridor 2
+panorama_125D49AB_1BB8_D9C3_41A2_B825791C9A03.label = Kitchen
+panorama_125D93A3_1BB8_29C3_41B2_419C128877A1.label = Office
+panorama_125D9DE6_1BB8_5945_4182_1411154D0EC2.label = Bathroom 1
+panorama_125DF774_1BBB_E945_41A4_472F6F0AC8ED.label = Staircase
+panorama_125FA43B_1BB8_2EC3_41B6_1F526603B2A3.label = Living Room 1
